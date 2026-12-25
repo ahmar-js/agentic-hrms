@@ -1,0 +1,3 @@
+# Never change these files: a PDF is recognised by its hash.
+*.pdf binary
+*.docx binary
